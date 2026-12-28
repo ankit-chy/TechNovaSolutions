@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Partner_Program__c</members>
+        <members>Partner_Registration__c</members>
+        <members>Deal_Registration__c</members>
+        <members>Integration_Log__c</members>
+        <members>Discount_Tier__mdt</members>
+        <members>Pricing_Rule__mdt</members>
+        <members>Trigger_Setting__mdt</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Account.Partner_Program__c</members>
+        <members>Opportunity.Partner_Account__c</members>
+        <members>Opportunity.Deal_Registration__c</members>
+        <members>Opportunity.Source__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Discount_Tier.CRM_Tier_1</members>
+        <members>Discount_Tier.CRM_Tier_2</members>
+        <members>Discount_Tier.CRM_Tier_3</members>
+        <members>Pricing_Rule.AI_Requires_CRM</members>
+        <members>Pricing_Rule.CRM_Suggests_Support</members>
+        <members>Pricing_Rule.CRM_3_Year_Price</members>
+        <name>CustomMetadata</name>
+    </types>
+    <types>
+        <members>Partner_Program__c</members>
+        <members>Partner_Registration__c</members>
+        <members>Deal_Registration__c</members>
+        <members>Integration_Log__c</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>Partner_Program__c-Partner Program Layout</members>
+        <members>Partner_Registration__c-Partner Registration Layout</members>
+        <members>Deal_Registration__c-Deal Registration Layout</members>
+        <members>Integration_Log__c-Integration Log Layout</members>
+        <name>Layout</name>
+    </types>
+    <version>68.0</version>
+</Package>
