@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Percent_Between_0_And_100</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+  Commission_Rate__c &lt; 0,
+  Commission_Rate__c &gt; 1,
+  Max_Discount__c &lt; 0,
+  Max_Discount__c &gt; 1
+)</errorConditionFormula>
+    <errorMessage>Commission Rate and Max Discount must be between 0% and 100%.</errorMessage>
+</ValidationRule>

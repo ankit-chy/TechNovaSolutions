@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Partner_Programs_List</fullName>
+    <columns>NAME</columns>
+    <columns>Tier__c</columns>
+    <columns>Commission_Rate__c</columns>
+    <columns>Max_Discount__c</columns>
+    <filterScope>Mine</filterScope>
+    <label>Partner Programs List</label>
+</ListView>
